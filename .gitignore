@@ -1,0 +1,28 @@
+# Secrets & credentials (NEVER commit!)
+firmware/secrets.yaml
+*secrets*.yaml
+!firmware/secrets.yaml.example
+
+# Local-only prototype & alternate hardware variants (keep GitHub repo focused on C3 Eco!)
+hardware/
+hardware_eco/
+hardware_smt/
+hardware_c3_eco/production/gerbers/
+firmware/garagedoor-secplus1.yaml
+firmware/garagedoor-secplus2.yaml
+firmware/garagedoor-drycontact.yaml
+firmware/garagedoor-s3-smt.yaml
+
+# Build / tool caches
+firmware/.esphome/
+.venv/
+KiCad/
+__pycache__/
+*.pyc
+
+# KiCad local/lock/backup files
+*.bak
+*.lck
+*.kicad_prl
+*-backups/
+fp-info-cache
